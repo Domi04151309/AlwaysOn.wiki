@@ -13,4 +13,4 @@ This is a lst of people who translate the app.
 - Domi04151309
 
 ### Russian
--
+- Igor Nechiporenko
