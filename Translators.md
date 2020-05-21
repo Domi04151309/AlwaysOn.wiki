@@ -1,4 +1,4 @@
-This is a lst of people who translate the app.
+This is a list of people who translate the app. Translations might not be 100% accurate.
 
 ### Dutch
 - Heimen Stoffels (Vistaus)
