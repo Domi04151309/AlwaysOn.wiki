@@ -14,3 +14,6 @@ This is a list of people who translated the app. Translations might not be 100% 
 
 ### Russian
 - Igor Nechiporenko
+
+### Spanish
+- Diego Sangunietti (sguinetti)
