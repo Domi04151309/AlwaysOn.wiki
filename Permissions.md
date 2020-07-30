@@ -12,6 +12,9 @@ This permission is required to turn off the screen after one of the animations g
 ### Foreground service
 This permission is required to run a service that detects when you turn off your screen.
 
+### Ignore Battery Optimizations
+This permission is required to avoid delays caused by battery optimizations.
+
 ### Notification access
 This permission is required to display notification icons and the notification count on your always on display. It also enables the do not disturb functionality.
 
