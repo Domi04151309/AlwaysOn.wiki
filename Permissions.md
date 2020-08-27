@@ -27,6 +27,9 @@ This permission is required to start the service after you have started your dev
 ### Reorder tasks
 This permission is required to assure that you do not accidentally switch apps while the always on display is running.
 
+### Request delete packages
+This permission is required for the uninstall button in the help center.
+
 ### Root
 This permission can replace the **device admin** permission and turn off the screen after one of the animations got displayed.
 
