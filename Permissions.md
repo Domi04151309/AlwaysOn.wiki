@@ -15,11 +15,23 @@ This permission is required to run a service that detects when you turn off your
 ### Ignore Battery Optimizations
 This permission is required to avoid delays caused by battery optimizations.
 
+### Internet
+This permission is required to show the weather and load a list of contributors on the about page..
+
 ### Notification access
 This permission is required to display notification icons and the notification count on your always on display. It also enables the do not disturb functionality.
 
 ### Phone
 This permission is required to detect incoming phone calls and stop the always on display.
+
+### Query All Packages
+This permission is required to display notification icons and filter notifications.
+
+### Read Calendar
+This permission is required to show upcoming events on the AOD.
+
+### Read External Storage
+This permission is required to set custom background images.
 
 ### Receive boot completed
 This permission is required to start the service after you have started your device.
